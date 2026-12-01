@@ -4,9 +4,9 @@
 
 - It was built in Feb 2026 as a demo of an automated customer-experience audit for financial-services websites (see `prd-cx-audit-scanner.md`).
 - Its Claude call still names Claude Sonnet 4.5, which was retired on Nov 30, 2026, so it no longer works as-is.
-- The Vercel project is paused and this repository is archived. Nothing has been deleted.
+- The Vercel project is paused. The repository is due to be archived (read-only). Nothing has been deleted.
 
-To bring it back: unarchive the repo, change the model in `api/generate-audit.ts` to a current Claude model, and unpause the Vercel project.
+To bring it back: unarchive the repo if it has been archived, change the model in `api/generate-audit.ts` to a current Claude model, and unpause the Vercel project.
 
 See issue #3.
 

@@ -1,3 +1,17 @@
+# CX Audit Scanner (deprecated)
+
+**Deprecated on Dec 1, 2026.** This project is no longer maintained or deployed.
+
+- It was built in Feb 2026 as a demo of an automated customer-experience audit for financial-services websites (see `prd-cx-audit-scanner.md`).
+- Its Claude call still names Claude Sonnet 4.5, which was retired on Nov 30, 2026, so it no longer works as-is.
+- The Vercel project is paused and this repository is archived. Nothing has been deleted.
+
+To bring it back: unarchive the repo, change the model in `api/generate-audit.ts` to a current Claude model, and unpause the Vercel project.
+
+See issue #3.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
